@@ -149,9 +149,9 @@ GitHub: [@RahulBhavsar7982](https://github.com/RahulBhavsar7982)
 
 ## Next Steps
 
-- Tune hyperparameters with `GridSearchCV` on the whole pipeline
-- Compare other models (Random Forest, Logistic Regression)
-- Build a small Streamlit app that takes passenger details and shows the prediction
+- mathematical transformations (especially the log transform)
+-  to handle skewed data, using scikit-learn's
+-   FunctionTransformer and ColumnTransformer on the Titanic dataset.
 
 ---
 
